@@ -1,3 +1,5 @@
+> **SlutyGram** is a rebranded fork of AyuGram4A - credit to AyuGram and exteraGram. See [SLUTYGRAM.md](SLUTYGRAM.md).
+
 # AyuGram for Android
 
 ![AyuGram Logo](.github/AyuGram.png)

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <resources>
-  <string name="AyuPreferences">Preferências do AyuGram</string>
+  <string name="AyuPreferences">Preferências do SlutyGram</string>
   <string name="GhostEssentialsHeader">Essenciais do fantasma</string>
   <string name="SendReadPackets">Enviar status de leitura</string>
   <string name="SendOnlinePackets">Enviar status online</string>
@@ -25,7 +25,7 @@
   <string name="MessageSavingSaveForBots">Save in bot dialogs</string>
   <string name="QoLTogglesHeader">Funcionalidades úteis</string>
   <string name="ShowFromChannel">Mostrar rótulo «canal»</string>
-  <string name="KeepAliveService">AyuGram Push Service</string>
+  <string name="KeepAliveService">SlutyGram Push Service</string>
   <string name="EnableAds">Habilitar anúncios</string>
   <string name="LocalPremium">Local Telegram Premium</string>
   <string name="CustomizationHeader">Personalização</string>
@@ -71,7 +71,7 @@ Você também pode usar texto simples, mas não se esqueça de escapar de parên
   <string name="AyuSyncDownloadAgent">Descarregar cliente</string>
   <string name="WALMode">Ativar o modo WAL</string>
   <string name="ClearAyuDatabase">Clear Ayu Database</string>
-  <string name="ClearAyuDatabaseNotification">AyuGram database cleared</string>
+  <string name="ClearAyuDatabaseNotification">SlutyGram database cleared</string>
   <string name="EraseLocalDatabase">Erase Local Database</string>
   <string name="BetaFeatures">Funcionalidades Beta</string>
   <string name="StickerConfirmation">Confirmação do envio do autocolante</string>

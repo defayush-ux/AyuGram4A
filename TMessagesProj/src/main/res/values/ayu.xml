@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <resources>
-  <string name="AyuPreferences">AyuGram Preferences</string>
+  <string name="AyuPreferences">SlutyGram Preferences</string>
   <string name="GhostEssentialsHeader">Ghost essentials</string>
   <string name="DontSendReadPackets">Don\'t read messages</string>
   <string name="DontSendOnlinePackets">Don\'t send online</string>
@@ -25,7 +25,7 @@
   <string name="MessageSavingSaveReactions">Save reactions</string>
   <string name="MessageSavingSaveForBots">Save in bot dialogs</string>
   <string name="QoLTogglesHeader">Useful features</string>
-  <string name="KeepAliveService">AyuGram Push Service</string>
+  <string name="KeepAliveService">SlutyGram Push Service</string>
   <string name="DisableAds">Disable ads</string>
   <string name="LocalPremium">Local Telegram Premium</string>
   <string name="CustomizationHeader">Customization</string>
@@ -71,7 +71,7 @@
   <string name="AyuSyncDownloadAgent">Download agent</string>
   <string name="WALMode">Enable WAL mode</string>
   <string name="ClearAyuDatabase">Clear Ayu Database</string>
-  <string name="ClearAyuDatabaseNotification">AyuGram database cleared</string>
+  <string name="ClearAyuDatabaseNotification">SlutyGram database cleared</string>
   <string name="EraseLocalDatabase">Erase Local Database</string>
   <string name="BetaFeatures">Beta features</string>
   <string name="StickerConfirmation">Confirmation when sending stickers</string>
@@ -98,7 +98,7 @@
   <string name="ContextCopyID">Copy ID</string>
   <string name="IDCopiedToast">ID copied to clipboard.</string>
   <string name="ContextHideMessage">Hide</string>
-  <string name="SettingsWatermark">AyuGram developed and maintained by Radolyn Labs.</string>
+  <string name="SettingsWatermark">SlutyGram is a fork of AyuGram, which is developed and maintained by Radolyn Labs.</string>
   <string name="SettingsDescription">Just an exteraGram based client with ToS breaking features in mind.</string>
   <string name="SecretMessageTecno">Tecno phones are the best.</string>
   <string name="SecretMessageXiaomiSuccess">You\'re using a good phone.</string>

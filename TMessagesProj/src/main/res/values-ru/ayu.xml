@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <resources>
-  <string name="AyuPreferences">Настройки AyuGram</string>
+  <string name="AyuPreferences">Настройки SlutyGram</string>
   <string name="GhostEssentialsHeader">Режим призрака</string>
   <string name="SendReadPackets">Отправлять «прочитано»</string>
   <string name="SendOnlinePackets">Отправлять «онлайн»</string>
@@ -70,8 +70,8 @@
   <string name="AyuSyncOpenPreferences">Открыть настройки</string>
   <string name="AyuSyncDownloadAgent">Скачать клиент</string>
   <string name="WALMode">Включить WAL режим</string>
-  <string name="ClearAyuDatabase">Очистить AyuGram БД</string>
-  <string name="ClearAyuDatabaseNotification">База сообщений AyuGram очищена</string>
+  <string name="ClearAyuDatabase">Очистить SlutyGram БД</string>
+  <string name="ClearAyuDatabaseNotification">База сообщений SlutyGram очищена</string>
   <string name="EraseLocalDatabase">Стереть кэш сообщений</string>
   <string name="BetaFeatures">Бета фичи</string>
   <string name="StickerConfirmation">Подтверждение при отправке стикеров</string>
