@@ -85,7 +85,14 @@ jobs:
 
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
-
+      - name: Create signing key
+        run: |
+          mkdir -p TMessagesProj/config
+          rm -f TMessagesProj/config/extera.jks
+          keytool -genkeypair -keystore TMessagesProj/config/extera.jks -alias ayu -keyalg RSA -keysize 2048 -validity 10000 -storepass ayupass123 -keypass ayupass123 -dname "CN=Ayu"
+          echo "SIGNING_KEY_STORE_PASSWORD=ayupass123" >> local.properties
+          echo "SIGNING_KEY_ALIAS=ayu" >> local.properties
+          echo "SIGNING_KEY_PASSWORD=ayupass123" >> local.properties
       - name: Build with Gradle
         run: ./gradlew assembleAfatRelease
 
