@@ -56,7 +56,7 @@ jobs:
           restore-keys: ccache
 
       - name: Setup Android SDK Tools
-        uses: android-actions/setup-android@v2
+        uses: android-actions/setup-android@v3
 
       - name: Prepare Environment
         run: |
